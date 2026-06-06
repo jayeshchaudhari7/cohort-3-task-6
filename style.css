@@ -1422,6 +1422,7 @@ nav i {
     align-items: start;
     padding: 1rem 3.5rem;
     text-align: start;
+    justify-content: center;
   }
   .sec-7-bottom h1 {
     width: 85%;
